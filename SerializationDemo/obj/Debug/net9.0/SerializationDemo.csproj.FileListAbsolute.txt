@@ -1,0 +1,14 @@
+c:\Users\macak\SerializationDemo\SerializationDemo\bin\Debug\net9.0\SerializationDemo.exe
+c:\Users\macak\SerializationDemo\SerializationDemo\bin\Debug\net9.0\SerializationDemo.deps.json
+c:\Users\macak\SerializationDemo\SerializationDemo\bin\Debug\net9.0\SerializationDemo.runtimeconfig.json
+c:\Users\macak\SerializationDemo\SerializationDemo\bin\Debug\net9.0\SerializationDemo.dll
+c:\Users\macak\SerializationDemo\SerializationDemo\bin\Debug\net9.0\SerializationDemo.pdb
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\SerializationDemo.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\SerializationDemo.AssemblyInfoInputs.cache
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\SerializationDemo.AssemblyInfo.cs
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\SerializationDemo.csproj.CoreCompileInputs.cache
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\SerializationDemo.dll
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\refint\SerializationDemo.dll
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\SerializationDemo.pdb
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\SerializationDemo.genruntimeconfig.cache
+c:\Users\macak\SerializationDemo\SerializationDemo\obj\Debug\net9.0\ref\SerializationDemo.dll
